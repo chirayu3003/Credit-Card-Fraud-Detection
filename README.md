@@ -96,7 +96,7 @@ Comprehensive model evaluation involves rigorous performance quantification and 
 
 **1. Clone the repository & install dependencies**
 ```bash
-git clone https://github.com/your-username/credit-card-fraud-detection.git
+git clone https://github.com/chirayu3003/credit-card-fraud-detection.git
 cd credit-card-fraud-detection
 pip install -r requirements.txt
 ```
