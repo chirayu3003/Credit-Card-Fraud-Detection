@@ -71,11 +71,14 @@ Comprehensive model evaluation involves rigorous performance quantification and 
 
 | Receiver Operating Characteristic (ROC) | Precision-Recall (PR) Curve |
 | :---: | :---: |
-| *[Insert ROC Curve Here]* | *[Insert PR Curve Here]* |
+|<img width="1974" height="1525" alt="roc_curve_dataset1" src="https://github.com/user-attachments/assets/ec0250ab-ccf1-4e8c-99bf-a71e3dac8017" />
+ | <img width="2434" height="1515" alt="pr_curves_all_datasets" src="https://github.com/user-attachments/assets/1f38f150-af5a-4cfb-b06e-de2a07daa5a0" />
+ |
 
 | Confusion Matrix |
 | :---: |
-| *[Insert Confusion Matrix Here]* |
+| <img width="2879" height="632" alt="confusion_matrix_best_model" src="https://github.com/user-attachments/assets/4fe4314f-1b9e-4689-b758-2e1d585de6ce" />
+ |
 
 ## 📂 Project Structure
 ```text
